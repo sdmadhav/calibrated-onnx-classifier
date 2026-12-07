@@ -1,0 +1,6 @@
+{
+  "name": "Calibrated ONNX Classifier",
+  "description": "End-to-end AG News text classifier with PyTorch temperature scaling, ONNX INT8 quantization, FastAPI serving, and interactive calibration diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

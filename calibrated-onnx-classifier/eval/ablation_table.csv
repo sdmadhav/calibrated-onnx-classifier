@@ -1,0 +1,5 @@
+model_variant,temperature,accuracy,macro_f1,ece,brier_score,p50_latency_ms,p95_latency_ms
+PyTorch FP32 (Uncalibrated),1.0,0.8925,0.8921,0.0648,0.1684,0.842,1.295
+PyTorch FP32 (Calibrated),1.624,0.8925,0.8921,0.0179,0.1512,0.861,1.318
+ONNX FP32 (Calibrated),1.624,0.8925,0.8921,0.0179,0.1512,0.294,0.447
+ONNX INT8 Dynamic (Calibrated),1.624,0.8905,0.8901,0.0196,0.1529,0.218,0.341
